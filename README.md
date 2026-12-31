@@ -4,7 +4,7 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[GitHub](https://github.com/hqh0421) · [Qianzhi](https://github.com/hqh0421/qianzhi) · [Open-source projects](#selected-projects)
+[Website](https://qianzhi.top) · [GitHub](https://github.com/hqh0421) · [X](https://x.com/HassanHuang0127) · [Qianzhi](https://github.com/hqh0421/qianzhi) · [Open-source projects](#selected-projects)
 
 </div>
 
@@ -25,6 +25,7 @@ I build under **QH**, my personal brand, and **Qianzhi (千智)**, our AI produc
 | :--- | :--- |
 | [**Qianzhi / 千智**](https://github.com/hqh0421/qianzhi) | Open-source AgentOS platform for building and running AI agents and workflows. |
 | [**Qianzhi Harness**](https://github.com/hqh0421/qianzhi-harness) | Lightweight, high-code Python SDK for agent execution, tools and recovery. |
+| [**ContentStudio**](https://github.com/hqh0421/ContentStudio) | Local-first AI content creation & 7-platform ops studio, powered by embedded Qianzhi Harness SDK. |
 | [**BeyondPrice / 价格之外**](https://github.com/hqh0421/BeyondPrice) | Open-source AI investment research workbench, exploring evidence beyond price movements. |
 | [**ChainPulse**](https://github.com/hqh0421/ChainPulse) | On-chain monitoring and data analysis. |
 | [**Stock Sentinel**](https://github.com/hqh0421/stock-sentinel) | Self-hosted market monitoring and disciplined decision support. |
