@@ -4,7 +4,7 @@
 
 [English](README.md) · **简体中文**
 
-[GitHub](https://github.com/hqh0421) · [千智](https://github.com/hqh0421/qianzhi) · [开源项目](#主要开源项目)
+[官网](https://qianzhi.top) · [GitHub](https://github.com/hqh0421) · [X](https://x.com/HassanHuang0127) · [千智](https://github.com/hqh0421/qianzhi) · [开源项目](#主要开源项目)
 
 </div>
 
@@ -25,6 +25,7 @@
 | :--- | :--- |
 | [**千智 / Qianzhi**](https://github.com/hqh0421/qianzhi) | 用于构建和运行 AI Agent 与工作流的开源 AgentOS 平台。 |
 | [**Qianzhi Harness**](https://github.com/hqh0421/qianzhi-harness) | 轻量高代码 Python SDK，提供 Agent 执行、工具与恢复原语。 |
+| [**ContentStudio**](https://github.com/hqh0421/ContentStudio) | 本地优先的 AI 图文×视频创作与全网 7 端运营工作台，内嵌 Qianzhi Harness SDK。 |
 | [**价格之外 / BeyondPrice**](https://github.com/hqh0421/BeyondPrice) | 开源 AI 投研工作台，关注价格之外的证据与因素。 |
 | [**ChainPulse**](https://github.com/hqh0421/ChainPulse) | 链上数据监控与分析。 |
 | [**Stock Sentinel**](https://github.com/hqh0421/stock-sentinel) | 自托管市场监控和投资纪律辅助工具。 |
